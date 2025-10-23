@@ -1,0 +1,39 @@
+name: hardware_serial
+description: >-
+  Flutter application for streaming Android sensor data over USB CDC-ACM.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+platforms:
+  android:
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  sensors_plus: ^5.0.2
+  light: ^2.0.1
+  usb_serial: ^0.5.1
+  flutter_riverpod: ^2.5.1
+  rxdart: ^0.28.0
+  path_provider: ^2.1.2
+  intl: ^0.19.0
+  device_info_plus: ^10.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  mocktail: ^1.0.3
+
+dependency_overrides:
+  # Placeholder for potential forked usb_serial packages if needed.
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/device_filter.xml

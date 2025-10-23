@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Generic CDC-ACM class filter -->
+    <usb-device class="2" />
+    <!-- Example vendor/product overrides -->
+    <!-- <usb-device vendor-id="0x2341" product-id="0x0043" /> -->
+</resources>
