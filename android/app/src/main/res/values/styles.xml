@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.HardwareSerial" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowTranslucentStatus">false</item>
+    </style>
+</resources>
